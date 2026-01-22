@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <title>AYA Travel Blueprint — Ясно решение за пътуване</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AYA Travel Blueprint — персонален travel план за 24 часа. Без резервации. Без комисионни. Цена: 39 €." />
+
+  <!-- Open Graph (по-красиво споделяне) -->
+  <meta property="og:title" content="AYA Travel Blueprint — Ясно решение за пътуване">
+  <meta property="og:description" content="Персонален travel план за 24 часа. Без резервации. Без комисионни. 39 €.">
+  <meta property="og:type" content="website">
+
+  <style>
+    :root {
+      --bg:#05070b;
+      --card:#0a0f1c;
+      --text:#f3f4fa;
+      --muted:#a6aec2;
+      --accent:#19e6ff;
+      --accent-soft:#00bfd8;
+      --radius:18px;
+      --max:760px;
+    }
+
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top, #0b1222, #05070b 60%);
+      color:var(--text);
+      line-height:1.6;
+    }
+
+    .wrap {
+      max-width:var(--max);
+      margin:0 auto;
+      padding:42px 18px 60px;
+    }
+
+    .card {
+      background:linear-gradient(160deg,#0a1022,#05070b);
+      border:1px solid rgba(25,230,255,.25);
+      border-radius:var(--radius);
+      padding:28px 24px 30px;
+      box-shadow:0 30px 80px rgba(0,0,0,.6);
+    }
+
+    .eyebrow {
+      font-size:11px;
+      letter-spacing:.28em;
+      text-transform:uppercase;
+      color:var(--accent);
+      margin-bottom:10px;
+    }
+
+    h1 {
+      font-size:clamp(26px,4vw,32px);
+      line-height:1.2;
+      margin-bottom:14px;
+    }
+
+    .sub {
+      color:var(--muted);
+      font-size:15px;
+      margin-bottom:22px;
+    }
+
+    .list {
+      margin:22px 0 26px;
+      display:grid;
+      gap:10px;
+      font-size:14px;
+      color:var(--muted);
+      list-style:none;
+    }
+
+    .list li::before {
+      content:"✓";
+      color:var(--accent);
+      margin-right:8px;
+    }
+
+    .price {
+      font-size:15px;
+      margin-bottom:18px;
+    }
+
+    .price strong {
+      font-size:22px;
+      color:var(--accent);
+    }
+
+    .price small {
+      display:block;
+      margin-top:4px;
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    .cta {
+      display:inline-block;
+      width:100%;
+      text-align:center;
+      padding:14px 18px;
+      border-radius:999px;
+      background:linear-gradient(90deg,var(--accent),var(--accent-soft));
+      color:#020309;
+      font-weight:600;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      text-decoration:none;
+      margin-bottom:12px;
+    }
+
+    .note {
+      font-size:11px;
+      color:var(--muted);
+      text-align:center;
+    }
+
+    footer {
+      text-align:center;
+      font-size:11px;
+      color:var(--muted);
+      margin-top:26px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="eyebrow">Travel clarity system</div>
+      <h1>AYA Travel Blueprint</h1>
+      <p class="sub">
+        Персонален travel план за хора, които искат ясно решение,
+        а не агенционен хаос.
+      </p>
+
+      <ul class="list">
+        <li>Подходящи зони за настаняване</li>
+        <li>Логика по дни (без претрупване)</li>
+        <li>3 бюджетни сценария</li>
+        <li>Реалистичен транспорт и време</li>
+        <li>Ясно „какво си струва и какво не“</li>
+      </ul>
+
+      <div class="price">
+        Доставка до 24 часа · <strong>39 €</strong><br>
+        Без резервации · Без комисионни
+        <small>Подходящо за соло пътувания, двойки и семейства</small>
+      </div>
+
+      <!-- WhatsApp CTA с pre-filled текст -->
+      <a class="cta"
+         href="https://wa.me/359894842882?text=Здравейте!%20Искам%20AYA%20Travel%20Blueprint.%20От%20къде%20започваме%3F"
+         target="_blank">
+        Поръчай Blueprint в WhatsApp
+      </a>
+
+      <p class="note">
+        Това е decision system, не туристическа агенция.
+      </p>
+    </div>
+
+    <footer>
+      AYA · Travel clarity, not chaos.
+    </footer>
+  </div>
+</body>
+</html>
